@@ -1,0 +1,2 @@
+# Food-Segmentation-Multimodal-Idiomaticity-Recognition
+This project contains (1) A custom semantic segmentation pipeline for food items on a plate, including preprocessing, post-processing, and evaluation using mIoU on a provided dataset &amp; A multimodal classification model for idiomatic expressions, combining text and image understanding to predict the correct visual representation of idioms 
